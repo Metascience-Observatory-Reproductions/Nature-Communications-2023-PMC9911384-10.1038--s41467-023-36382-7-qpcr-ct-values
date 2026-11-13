@@ -1,0 +1,109 @@
+Figure 1: 0 windows
+Figure 2: 0 windows
+Figure 3: 0 windows
+Figure 4: 0 windows
+Figure 5: 0 windows
+Figure 6: 0 windows
+Supplementary Figure 1: 0 windows
+Supplementary Figure 2: 0 windows
+Supplementary Figure 3: 0 windows
+  Supplementary Figure 4: column D, rows 13-20: draws 9-16
+  Supplementary Figure 4: column D, rows 14-21: draws 10-17
+  Supplementary Figure 4: column E, rows 4-11: draws 0-7
+  Supplementary Figure 4: column E, rows 5-12: draws 1-8
+  Supplementary Figure 4: column E, rows 6-13: draws 2-9
+  Supplementary Figure 4: column E, rows 15-22: draws 11-18
+  Supplementary Figure 4: column E, rows 16-23: draws 12-19
+  Supplementary Figure 4: column E, rows 17-24: draws 13-20
+  Supplementary Figure 4: column E, rows 18-25: draws 14-21
+  Supplementary Figure 4: column E, rows 19-26: draws 15-22
+  Supplementary Figure 4: column E, rows 20-27: draws 16-23
+  Supplementary Figure 4: column E, rows 21-28: draws 17-24
+  Supplementary Figure 4: column E, rows 22-29: draws 18-25
+  Supplementary Figure 4: column E, rows 23-30: draws 19-26
+  Supplementary Figure 4: column E, rows 31-38: draws 27-34
+  Supplementary Figure 4: column E, rows 32-39: draws 28-35
+  Supplementary Figure 4: column E, rows 33-40: draws 29-36
+  Supplementary Figure 4: column E, rows 34-41: draws 30-37
+  Supplementary Figure 4: column E, rows 35-42: draws 31-38
+  Supplementary Figure 4: column E, rows 36-43: draws 32-39
+  Supplementary Figure 4: column E, rows 37-44: draws 33-40
+  Supplementary Figure 4: column E, rows 38-45: draws 34-41
+  Supplementary Figure 4: column E, rows 39-46: draws 35-42
+  Supplementary Figure 4: column E, rows 47-54: draws 44-51
+  Supplementary Figure 4: column E, rows 48-55: draws 45-52
+  Supplementary Figure 4: column E, rows 49-56: draws 46-53
+  Supplementary Figure 4: column M, rows 13-20: draws 90-97
+  Supplementary Figure 4: column M, rows 14-21: draws 91-98
+  Supplementary Figure 4: column N, rows 4-11: draws 0-7
+  Supplementary Figure 4: column N, rows 5-12: draws 1-8
+  Supplementary Figure 4: column N, rows 6-13: draws 2-9
+  Supplementary Figure 4: column N, rows 15-22: draws 11-18
+  Supplementary Figure 4: column N, rows 16-23: draws 12-19
+  Supplementary Figure 4: column N, rows 17-24: draws 13-20
+  Supplementary Figure 4: column N, rows 18-25: draws 14-21
+  Supplementary Figure 4: column N, rows 19-26: draws 15-22
+  Supplementary Figure 4: column N, rows 20-27: draws 16-23
+  Supplementary Figure 4: column N, rows 21-28: draws 17-24
+  Supplementary Figure 4: column N, rows 22-29: draws 18-25
+  Supplementary Figure 4: column N, rows 23-30: draws 19-26
+  Supplementary Figure 4: column N, rows 31-38: draws 108-115
+  Supplementary Figure 4: column N, rows 32-39: draws 109-116
+  Supplementary Figure 4: column N, rows 33-40: draws 110-117
+  Supplementary Figure 4: column N, rows 34-41: draws 111-118
+  Supplementary Figure 4: column N, rows 35-42: draws 112-119
+  Supplementary Figure 4: column N, rows 36-43: draws 113-120
+  Supplementary Figure 4: column N, rows 37-44: draws 114-121
+  Supplementary Figure 4: column N, rows 38-45: draws 115-122
+  Supplementary Figure 4: column N, rows 39-46: draws 116-123
+  Supplementary Figure 4: column N, rows 40-47: draws 117-124
+  Supplementary Figure 4: column N, rows 41-48: draws 118-125
+  Supplementary Figure 4: column N, rows 42-49: draws 119-126
+  Supplementary Figure 4: column N, rows 43-50: draws 120-127
+  Supplementary Figure 4: column N, rows 44-51: draws 121-128
+  Supplementary Figure 4: column N, rows 45-52: draws 122-129
+  Supplementary Figure 4: column N, rows 46-53: draws 123-130
+  Supplementary Figure 4: column N, rows 47-54: draws 124-131
+  Supplementary Figure 4: column N, rows 48-55: draws 125-132
+  Supplementary Figure 4: column N, rows 49-56: draws 126-133
+  Supplementary Figure 4: column N, rows 50-57: draws 127-134
+Supplementary Figure 4: 60 windows
+  Supplementary Figure 5: column D, rows 13-20: draws 198-205
+  Supplementary Figure 5: column D, rows 14-21: draws 199-206
+  Supplementary Figure 5: column E, rows 4-11: draws 162-169
+  Supplementary Figure 5: column E, rows 5-12: draws 163-170
+  Supplementary Figure 5: column E, rows 6-13: draws 164-171
+  Supplementary Figure 5: column E, rows 7-14: draws 165-172
+  Supplementary Figure 5: column E, rows 8-15: draws 166-173
+  Supplementary Figure 5: column E, rows 9-16: draws 167-174
+  Supplementary Figure 5: column E, rows 10-17: draws 168-175
+  Supplementary Figure 5: column E, rows 11-18: draws 169-176
+  Supplementary Figure 5: column E, rows 12-19: draws 170-177
+  Supplementary Figure 5: column E, rows 13-20: draws 171-178
+  Supplementary Figure 5: column E, rows 14-21: draws 172-179
+  Supplementary Figure 5: column E, rows 15-22: draws 173-180
+  Supplementary Figure 5: column E, rows 16-23: draws 174-181
+  Supplementary Figure 5: column E, rows 31-38: draws 216-223
+  Supplementary Figure 5: column E, rows 32-39: draws 217-224
+  Supplementary Figure 5: column E, rows 33-40: draws 218-225
+  Supplementary Figure 5: column E, rows 34-41: draws 219-226
+  Supplementary Figure 5: column E, rows 35-42: draws 220-227
+  Supplementary Figure 5: column E, rows 36-43: draws 221-228
+  Supplementary Figure 5: column E, rows 37-44: draws 222-229
+  Supplementary Figure 5: column E, rows 38-45: draws 223-230
+  Supplementary Figure 5: column E, rows 39-46: draws 224-231
+  Supplementary Figure 5: column E, rows 40-47: draws 225-232
+  Supplementary Figure 5: column E, rows 41-48: draws 226-233
+  Supplementary Figure 5: column E, rows 42-49: draws 227-234
+  Supplementary Figure 5: column E, rows 43-50: draws 228-235
+  Supplementary Figure 5: column E, rows 44-51: draws 229-236
+  Supplementary Figure 5: column E, rows 45-52: draws 230-237
+  Supplementary Figure 5: column E, rows 46-53: draws 231-238
+  Supplementary Figure 5: column E, rows 47-54: draws 232-239
+  Supplementary Figure 5: column E, rows 48-55: draws 233-240
+  Supplementary Figure 5: column E, rows 49-56: draws 234-241
+  Supplementary Figure 5: column E, rows 50-57: draws 235-242
+Supplementary Figure 5: 35 windows
+Supplementary Figure 6: 0 windows
+Supplementary Figure 7: 0 windows
+Supplementary Figure 8: 0 windows

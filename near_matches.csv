@@ -1,0 +1,190 @@
+sheet,excel_row,column,stream_position,min,max,published,generated,diff,relation
+Supplementary Figure 4,4,NCED3 (Ct),0,25.37,28.59,27.296,26.295999614801257,1.00e+00,differs by a multiple of 0.01
+Supplementary Figure 4,5,NCED3 (Ct),1,25.37,28.59,26.90834,27.90834253612906,-1.00e+00,differs by a multiple of 0.01
+Supplementary Figure 4,6,NCED3 (Ct),2,25.37,28.59,27.47,26.686905688233676,7.83e-01,other
+Supplementary Figure 4,7,NCED3 (Ct),3,25.37,28.59,26.23,28.21331604089588,-1.98e+00,other
+Supplementary Figure 4,8,NCED3 (Ct),4,25.37,28.59,27.1983,28.39830465542618,-1.20e+00,differs by a multiple of 0.01
+Supplementary Figure 4,9,NCED3 (Ct),5,25.37,28.59,26.51669,25.51669192803558,1.00e+00,differs by a multiple of 0.01
+Supplementary Figure 4,10,NCED3 (Ct),6,25.37,28.59,27.5405,27.070499671511353,4.70e-01,differs by a multiple of 0.01
+Supplementary Figure 4,11,NCED3 (Ct),7,25.37,28.59,27.51359,28.24358932294883,-7.30e-01,differs by a multiple of 0.01
+Supplementary Figure 4,12,NCED3 (Ct),8,25.37,28.59,27.11562,27.145620746579954,-3.00e-02,differs by a multiple of 0.01
+Supplementary Figure 4,13,NCED3 (Ct),9,25.37,28.59,26.8403,26.840299447677097,5.52e-07,equal
+Supplementary Figure 4,14,NCED3 (Ct),10,25.37,28.59,28.451,28.45100337202661,-3.37e-06,equal
+Supplementary Figure 4,15,NCED3 (Ct),11,25.37,28.59,26.82974,26.829735982934945,4.02e-06,equal
+Supplementary Figure 4,16,NCED3 (Ct),12,25.37,28.59,27.55178,27.55177744615823,2.55e-06,equal
+Supplementary Figure 4,17,NCED3 (Ct),13,25.37,28.59,27.21388,27.213879554299638,4.46e-07,equal
+Supplementary Figure 4,18,NCED3 (Ct),14,25.37,28.59,25.70142,25.701417478183284,2.52e-06,equal
+Supplementary Figure 4,19,NCED3 (Ct),15,25.37,28.59,28.26744,28.26743640469387,3.60e-06,equal
+Supplementary Figure 4,20,NCED3 (Ct),16,25.37,28.59,26.1624,26.162402504622005,-2.50e-06,equal
+Supplementary Figure 4,21,NCED3 (Ct),17,25.37,28.59,25.50543,25.505431697969325,-1.70e-06,equal
+Supplementary Figure 4,22,NCED3 (Ct),18,25.37,28.59,26.39,26.4259047160903,-3.59e-02,other
+Supplementary Figure 4,23,NCED3 (Ct),19,25.37,28.59,26.4435,28.44350175025407,-2.00e+00,differs by a multiple of 0.01
+Supplementary Figure 4,24,NCED3 (Ct),20,25.37,28.59,27.58083,28.234316597725265,-6.53e-01,other
+Supplementary Figure 4,25,NCED3 (Ct),21,25.37,28.59,27.23432,27.60082696782425,-3.67e-01,other
+Supplementary Figure 4,26,NCED3 (Ct),22,25.37,28.59,27.43243,27.432431940333917,-1.94e-06,equal
+Supplementary Figure 4,27,NCED3 (Ct),23,25.37,28.59,27.29155,28.571548680728302,-1.28e+00,differs by a multiple of 0.01
+Supplementary Figure 4,28,NCED3 (Ct),24,25.37,28.59,27.28137,27.481372673152947,-2.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,29,NCED3 (Ct),25,25.37,28.59,26.95147,27.651468107500115,-7.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,30,NCED3 (Ct),26,25.37,28.59,26.82189,27.121892599570565,-3.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,4,RD29A (Ct),81,28.01,30.97,29.58744,29.98744453884661,-4.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,5,RD29A (Ct),82,28.01,30.97,28.44623,29.246234467849135,-8.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,6,RD29A (Ct),83,28.01,30.97,29.32306,30.343059668727218,-1.02e+00,differs by a multiple of 0.01
+Supplementary Figure 4,7,RD29A (Ct),84,28.01,30.97,28.51448,28.31447934700176,2.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,8,RD29A (Ct),85,28.01,30.97,28.49728,29.297282514832915,-8.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,9,RD29A (Ct),86,28.01,30.97,28.92547,30.925472660753876,-2.00e+00,differs by a multiple of 0.01
+Supplementary Figure 4,10,RD29A (Ct),87,28.01,30.97,29.65343,30.653431298620998,-1.00e+00,differs by a multiple of 0.01
+Supplementary Figure 4,11,RD29A (Ct),88,28.01,30.97,29.73395,30.633948419932274,-9.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,12,RD29A (Ct),89,28.01,30.97,28.82816,28.528155844807625,3.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,13,RD29A (Ct),90,28.01,30.97,28.39686,28.396859247032555,7.53e-07,equal
+Supplementary Figure 4,14,RD29A (Ct),91,28.01,30.97,29.94318,29.943181698117407,-1.70e-06,equal
+Supplementary Figure 4,15,RD29A (Ct),92,28.01,30.97,29.02681,29.026808757893743,1.24e-06,equal
+Supplementary Figure 4,16,RD29A (Ct),93,28.01,30.97,29.954,29.95400405878201,-4.06e-06,equal
+Supplementary Figure 4,17,RD29A (Ct),94,28.01,30.97,28.9583,28.958304797764868,-4.80e-06,equal
+Supplementary Figure 4,18,RD29A (Ct),95,28.01,30.97,28.56557,28.565565713029358,4.29e-06,equal
+Supplementary Figure 4,19,RD29A (Ct),96,28.01,30.97,30.32559,30.32559113189578,-1.13e-06,equal
+Supplementary Figure 4,20,RD29A (Ct),97,28.01,30.97,28.28704,28.28704116066918,-1.16e-06,equal
+Supplementary Figure 4,21,RD29A (Ct),98,28.01,30.97,29.39167,29.391665963046254,4.04e-06,equal
+Supplementary Figure 4,22,RD29A (Ct),99,28.01,30.97,29.82406,29.5240561613068,3.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,23,RD29A (Ct),100,28.01,30.97,29.78597,29.78596731942147,2.68e-06,equal
+Supplementary Figure 4,24,RD29A (Ct),101,28.01,30.97,29.49516,28.995157679338007,5.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,25,RD29A (Ct),102,28.01,30.97,29.65629,29.456294579654934,2.00e-01,differs by a multiple of 0.01
+Supplementary Figure 4,26,RD29A (Ct),103,28.01,30.97,29.13524,30.835242529399693,-1.70e+00,differs by a multiple of 0.01
+Supplementary Figure 4,27,RD29A (Ct),104,28.01,30.97,29.55939,29.439391095619648,1.20e-01,differs by a multiple of 0.01
+Supplementary Figure 4,28,RD29A (Ct),105,28.01,30.97,29.80544,30.645436657480893,-8.40e-01,differs by a multiple of 0.01
+Supplementary Figure 4,29,RD29A (Ct),106,28.01,30.97,29.66674,30.716737033259122,-1.05e+00,differs by a multiple of 0.01
+Supplementary Figure 4,30,RD29A (Ct),107,28.01,30.97,29.41186,29.811855547670277,-4.00e-01,differs by a multiple of 0.01
+Supplementary Figure 5,4,ICS1 (Ct),189,26.16,28.88,25.5031,28.613098339438437,-3.11e+00,differs by a multiple of 0.01
+Supplementary Figure 5,5,ICS1 (Ct),190,26.16,28.88,25.30573,26.905733210481703,-1.60e+00,differs by a multiple of 0.01
+Supplementary Figure 5,6,ICS1 (Ct),191,26.16,28.88,25.01443,27.034433097429574,-2.02e+00,differs by a multiple of 0.01
+Supplementary Figure 5,7,ICS1 (Ct),192,26.16,28.88,26.84094,28.84094320550561,-2.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,8,ICS1 (Ct),193,26.16,28.88,26.27638,27.84638180371374,-1.57e+00,differs by a multiple of 0.01
+Supplementary Figure 5,9,ICS1 (Ct),194,26.16,28.88,26.70949,28.709494322501122,-2.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,10,ICS1 (Ct),195,26.16,28.88,25.64197,27.42896895032376,-1.79e+00,other
+Supplementary Figure 5,11,ICS1 (Ct),196,26.16,28.88,25.86658,27.266584653668104,-1.40e+00,differs by a multiple of 0.01
+Supplementary Figure 5,12,ICS1 (Ct),197,26.16,28.88,25.95311,27.953106481842696,-2.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,13,ICS1 (Ct),198,26.16,28.88,26.57438,26.574382797814906,-2.80e-06,equal
+Supplementary Figure 5,14,ICS1 (Ct),199,26.16,28.88,27.7182,27.718198398351667,1.60e-06,equal
+Supplementary Figure 5,15,ICS1 (Ct),200,26.16,28.88,26.80933,26.809334793016316,-4.79e-06,equal
+Supplementary Figure 5,16,ICS1 (Ct),201,26.16,28.88,28.77762,28.777616307102143,3.69e-06,equal
+Supplementary Figure 5,17,ICS1 (Ct),202,26.16,28.88,27.79571,27.795714774653316,-4.77e-06,equal
+Supplementary Figure 5,18,ICS1 (Ct),203,26.16,28.88,27.56088,27.56088085811585,-8.58e-07,equal
+Supplementary Figure 5,19,ICS1 (Ct),204,26.16,28.88,27.255,27.25499949079007,5.09e-07,equal
+Supplementary Figure 5,20,ICS1 (Ct),205,26.16,28.88,28.55427,28.55427059214562,-5.92e-07,equal
+Supplementary Figure 5,21,ICS1 (Ct),206,26.16,28.88,27.15033,27.150329872220755,1.28e-07,equal
+Supplementary Figure 5,22,ICS1 (Ct),207,26.16,28.88,30.94401,26.944010843485593,4.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,23,ICS1 (Ct),208,26.16,28.88,31.62416,26.62415503948927,5.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,24,ICS1 (Ct),209,26.16,28.88,30.69831,26.628307150155305,4.07e+00,differs by a multiple of 0.01
+Supplementary Figure 5,25,ICS1 (Ct),210,26.16,28.88,27.67116,27.471155887022615,2.00e-01,differs by a multiple of 0.01
+Supplementary Figure 5,26,ICS1 (Ct),211,26.16,28.88,26.95906,26.848064605556427,1.11e-01,other
+Supplementary Figure 5,27,ICS1 (Ct),212,26.16,28.88,27.26021,26.748213027752936,5.12e-01,other
+Supplementary Figure 5,28,ICS1 (Ct),213,26.16,28.88,29.9943,27.994303775578736,2.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,29,ICS1 (Ct),214,26.16,28.88,30.28965,26.289645066596567,4.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,30,ICS1 (Ct),215,26.16,28.88,29.86632,28.066320397928358,1.80e+00,differs by a multiple of 0.01
+Supplementary Figure 5,4,ACT2 (Ct),162,18.56,20.43,19.77547,19.77547224698588,-2.25e-06,equal
+Supplementary Figure 5,5,ACT2 (Ct),163,18.56,20.43,19.26072,19.260715098863002,4.90e-06,equal
+Supplementary Figure 5,6,ACT2 (Ct),164,18.56,20.43,19.22468,19.224682862074115,-2.86e-06,equal
+Supplementary Figure 5,7,ACT2 (Ct),165,18.56,20.43,19.558,19.557996458001433,3.54e-06,equal
+Supplementary Figure 5,8,ACT2 (Ct),166,18.56,20.43,19.94443,19.94442525393795,4.75e-06,equal
+Supplementary Figure 5,9,ACT2 (Ct),167,18.56,20.43,18.97346,18.97346249372931,-2.49e-06,equal
+Supplementary Figure 5,10,ACT2 (Ct),168,18.56,20.43,19.33184,19.33183524180902,4.76e-06,equal
+Supplementary Figure 5,11,ACT2 (Ct),169,18.56,20.43,19.05683,19.056834104408043,-4.10e-06,equal
+Supplementary Figure 5,12,ACT2 (Ct),170,18.56,20.43,19.73805,19.738049609982408,3.90e-07,equal
+Supplementary Figure 5,13,ACT2 (Ct),171,18.56,20.43,18.90376,18.903759277770295,7.22e-07,equal
+Supplementary Figure 5,14,ACT2 (Ct),172,18.56,20.43,20.17501,20.17501448838506,-4.49e-06,equal
+Supplementary Figure 5,15,ACT2 (Ct),173,18.56,20.43,19.95608,19.95608216773253,-2.17e-06,equal
+Supplementary Figure 5,16,ACT2 (Ct),174,18.56,20.43,19.80969,19.80969229499111,-2.29e-06,equal
+Supplementary Figure 5,17,ACT2 (Ct),175,18.56,20.43,19.71569,19.7156934229983,-3.42e-06,equal
+Supplementary Figure 5,18,ACT2 (Ct),176,18.56,20.43,19.25609,19.256085172623862,4.83e-06,equal
+Supplementary Figure 5,19,ACT2 (Ct),177,18.56,20.43,19.55079,19.550792732548434,-2.73e-06,equal
+Supplementary Figure 5,20,ACT2 (Ct),178,18.56,20.43,20.19566,20.195655981160236,4.02e-06,equal
+Supplementary Figure 5,21,ACT2 (Ct),179,18.56,20.43,19.64787,19.64787268658867,-2.69e-06,equal
+Supplementary Figure 5,22,ACT2 (Ct),180,18.56,20.43,20.13037,20.130365720153787,4.28e-06,equal
+Supplementary Figure 5,23,ACT2 (Ct),181,18.56,20.43,19.14428,19.14427806838881,1.93e-06,equal
+Supplementary Figure 5,24,ACT2 (Ct),182,18.56,20.43,18.8845,19.88450290254783,-1.00e+00,differs by a multiple of 0.01
+Supplementary Figure 5,25,ACT2 (Ct),184,18.56,20.43,19.67142,19.671421772853936,-1.77e-06,equal
+Supplementary Figure 5,26,ACT2 (Ct),183,18.56,20.43,19.05558,19.055583297382107,-3.30e-06,equal
+Supplementary Figure 5,27,ACT2 (Ct),185,18.56,20.43,19.46001,19.46001192691503,-1.93e-06,equal
+Supplementary Figure 5,28,ACT2 (Ct),186,18.56,20.43,18.75561,19.055611207834446,-3.00e-01,differs by a multiple of 0.01
+Supplementary Figure 5,29,ACT2 (Ct),187,18.56,20.43,19.61578,19.615784113032277,-4.11e-06,equal
+Supplementary Figure 5,30,ACT2 (Ct),188,18.56,20.43,20.26766,20.267661977063398,-1.98e-06,equal
+Supplementary Figure 4,31,NCED3 (Ct),54,,,22.97041,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,32,NCED3 (Ct),55,,,23.49133,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,33,NCED3 (Ct),56,,,23.38749,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,34,NCED3 (Ct),57,,,24.23979,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,35,NCED3 (Ct),58,,,24.37033,,,width 2.96: no agreement
+Supplementary Figure 4,36,NCED3 (Ct),59,,,24.11841,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,37,NCED3 (Ct),60,,,23.6974,,,width 2.96: no agreement
+Supplementary Figure 4,38,NCED3 (Ct),61,,,23.26073,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,39,NCED3 (Ct),62,,,23.16655,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,40,NCED3 (Ct),63,,,23.62218,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,41,NCED3 (Ct),64,,,24.24133,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,42,NCED3 (Ct),65,,,23.43761,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,43,NCED3 (Ct),66,,,23.11779,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,44,NCED3 (Ct),67,,,22.51467,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,45,NCED3 (Ct),68,,,23.34125,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,46,NCED3 (Ct),69,,,22.8519,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,47,NCED3 (Ct),70,,,22.24325,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,48,NCED3 (Ct),71,,,23.07249,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,49,NCED3 (Ct),72,,,23.51214,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,50,NCED3 (Ct),73,,,23.81185,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,51,NCED3 (Ct),74,,,24.36694,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,52,NCED3 (Ct),75,,,22.66155,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,53,NCED3 (Ct),76,,,23.13426,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,54,NCED3 (Ct),77,,,23.5438,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,55,NCED3 (Ct),78,,,23.05132,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,56,NCED3 (Ct),79,,,23.16896,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,57,NCED3 (Ct),80,,,22.63111,,,width 2.96: last 3 decimals of published - b*u agree
+Supplementary Figure 4,31,RD29A (Ct),135,,,22.45939,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,32,RD29A (Ct),136,,,23.11917,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,33,RD29A (Ct),137,,,22.74929,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,34,RD29A (Ct),138,,,22.91895,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,35,RD29A (Ct),139,,,22.43176,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,36,RD29A (Ct),140,,,22.57861,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,37,RD29A (Ct),141,,,23.19597,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,38,RD29A (Ct),142,,,23.41648,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,39,RD29A (Ct),143,,,23.37514,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,40,RD29A (Ct),144,,,23.50211,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,41,RD29A (Ct),145,,,22.29484,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,42,RD29A (Ct),146,,,22.06492,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,43,RD29A (Ct),147,,,22.65003,,,width 2.53: no agreement
+Supplementary Figure 4,44,RD29A (Ct),148,,,22.35168,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,45,RD29A (Ct),149,,,23.3208,,,width 2.53: no agreement
+Supplementary Figure 4,46,RD29A (Ct),150,,,23.60406,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,47,RD29A (Ct),151,,,23.14994,,,width 2.53: no agreement
+Supplementary Figure 4,48,RD29A (Ct),152,,,22.84141,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,49,RD29A (Ct),153,,,22.08652,,,width 2.53: no agreement
+Supplementary Figure 4,50,RD29A (Ct),154,,,22.61107,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,51,RD29A (Ct),155,,,22.44869,,,width 2.53: no agreement
+Supplementary Figure 4,52,RD29A (Ct),156,,,23.907,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,53,RD29A (Ct),157,,,23.00694,,,width 2.53: no agreement
+Supplementary Figure 4,54,RD29A (Ct),158,,,22.57945,,,width 2.53: no agreement
+Supplementary Figure 4,55,RD29A (Ct),159,,,23.15152,,,width 2.53: last 3 decimals of published - b*u agree
+Supplementary Figure 4,56,RD29A (Ct),160,,,23.53302,,,width 2.53: no agreement
+Supplementary Figure 4,57,RD29A (Ct),161,,,23.94082,,,width 2.53: no agreement
+Supplementary Figure 5,31,ICS1 (Ct),243,,,19.36522,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,32,ICS1 (Ct),244,,,19.10647,,,width 2.82: no agreement
+Supplementary Figure 5,33,ICS1 (Ct),245,,,19.07384,,,width 2.82: no agreement
+Supplementary Figure 5,34,ICS1 (Ct),246,,,20.15501,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,35,ICS1 (Ct),247,,,20.76383,,,width 2.82: no agreement
+Supplementary Figure 5,36,ICS1 (Ct),248,,,20.32801,,,width 2.82: no agreement
+Supplementary Figure 5,37,ICS1 (Ct),249,,,19.0793,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,38,ICS1 (Ct),250,,,18.35535,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,39,ICS1 (Ct),251,,,18.19444,,,width 2.82: no agreement
+Supplementary Figure 5,40,ICS1 (Ct),252,,,20.00239,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,41,ICS1 (Ct),253,,,20.08441,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,42,ICS1 (Ct),254,,,20.13912,,,width 2.82: no agreement
+Supplementary Figure 5,43,ICS1 (Ct),255,,,22.16192,,,width 2.82: no agreement
+Supplementary Figure 5,44,ICS1 (Ct),256,,,21.50393,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,45,ICS1 (Ct),257,,,21.77041,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,46,ICS1 (Ct),258,,,19.05785,,,width 2.82: no agreement
+Supplementary Figure 5,47,ICS1 (Ct),259,,,18.47806,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,48,ICS1 (Ct),260,,,18.6405,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,49,ICS1 (Ct),261,,,21.50018,,,width 2.82: no agreement
+Supplementary Figure 5,50,ICS1 (Ct),262,,,21.09121,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,51,ICS1 (Ct),263,,,21.14947,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,52,ICS1 (Ct),264,,,21.70637,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,53,ICS1 (Ct),265,,,22.65578,,,width 2.82: last 3 decimals of published - b*u agree
+Supplementary Figure 5,54,ICS1 (Ct),266,,,22.51805,,,width 2.82: no agreement
+Supplementary Figure 5,55,ICS1 (Ct),267,,,21.97146,,,width 2.82: no agreement
+Supplementary Figure 5,56,ICS1 (Ct),268,,,21.19347,,,width 2.82: no agreement
+Supplementary Figure 5,57,ICS1 (Ct),269,,,21.44793,,,width 2.82: last 3 decimals of published - b*u agree
