@@ -11,6 +11,10 @@
 Lajeunesse G., Roussin-Léveillée C., Boutin S., Fortin É., Laforest-Lapointe I., Moffett P. "Light prevents pathogen-induced aqueous microenvironments via potentiation of salicylic acid signaling." *Nature Communications* 2023; 14: 713.
 [doi:10.1038/s41467-023-36382-7](https://doi.org/10.1038/s41467-023-36382-7) · [Europe PMC](https://europepmc.org/article/PMC/PMC9911384).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data File (`41467_2023_36382_MOESM3_ESM.xlsx`) has one sheet per figure. "Supplementary Figure 4" holds Ct values for the ABA marker genes NCED3 (panel a) and RD29A (panel b) and the reference gene ACT2, for Control and *Pst* DC3000 plants under three light regimes (LL, LD, DD), 3 biological x 3 technical replicates (54 rows). "Supplementary Figure 5" holds ICS1 and ACT2 in the same layout. Both have a "Normalized relative expression" column. The Results cite them: "transcript levels of the ABA biosynthesis and signaling marker genes, NCED3 and RD29A, respectively, in WT infected plants were similar under all light conditions (Supplementary Fig. 4)".
@@ -189,7 +193,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This study was supported by two Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grants respectively to P.M. and I.L.-L., as well as by a Fonds de Recherche du Québec—Nature et Technologies (FRQ-NT) Team Grant and NOVA-NSERC Alliance Grant to P.M. (PI) and I.L.-L. (co-PI). I.L.-L. is also supported by a Canada Research Chair T2. G.L. was supported by an Excellence Scholarship from the Faculty of Science of Université de Sherbrooke and by a Canada Graduate Scholarship (NSERC-MSc). C.R.-L. was supported by a VoiceAge excellence fellowship and an FRQ-NT PhD scholarship."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
